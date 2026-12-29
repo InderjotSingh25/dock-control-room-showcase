@@ -1,0 +1,14 @@
+trip_data/
+data/
+*.parquet
+*.duckdb
+*.csv.gz
+*.json.gz
+city.json
+geo.json
+node_modules/
+dist/
+.tmp/
+target/
+logs/
+__pycache__/

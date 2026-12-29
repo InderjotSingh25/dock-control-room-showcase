@@ -1,0 +1,12 @@
+name: dock_control
+version: "1.0"
+profile: dock_control
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+models:
+  dock_control:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

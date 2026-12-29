@@ -1,0 +1,26 @@
+{
+ "visual": {
+  "name": "dockControlRoom",
+  "displayName": "Dock Control Room",
+  "guid": "dockControlRoom39159569FF27485484F061B8A5E32270",
+  "visualClassName": "Visual",
+  "version": "1.1.0.0",
+  "description": "Citi Bike 3D control room",
+  "supportUrl": "https://github.com/InderjotSingh25",
+  "gitHubUrl": ""
+ },
+ "apiVersion": "5.11.1",
+ "author": {
+  "name": "Inderjot Singh",
+  "email": "inderjotsingh837@gmail.com"
+ },
+ "assets": {
+  "icon": "assets/icon.png"
+ },
+ "externalJS": null,
+ "style": "style/visual.less",
+ "capabilities": "capabilities.json",
+ "dependencies": null,
+ "stringResources": [],
+ "version": "1.1.0.0"
+}

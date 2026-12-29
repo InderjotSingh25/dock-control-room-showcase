@@ -1,0 +1,10 @@
+dock_control:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../trip_data/warehouse.duckdb
+      threads: 1
+      settings:
+        preserve_insertion_order: false
+        temp_directory: ../trip_data/duck_tmp
